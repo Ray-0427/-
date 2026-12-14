@@ -1,21 +1,23 @@
-# 溫度換算
+# 溫度轉換器
 
-使用 JavaFX 與 Maven 製作的攝氏／華氏雙向轉換小工具。
+這是一個使用 JavaFX 製作的攝氏與華氏溫度換算小工具。
 
-## 功能
+<img width="512" height="365" alt="image" src="https://github.com/user-attachments/assets/b00bd248-2089-4137-bc3a-e4cb9900b526" />
+<img width="518" height="352" alt="image" src="https://github.com/user-attachments/assets/616d43aa-6dee-4887-ac4c-d5ed4ffc947a" />
 
-- 將攝氏轉換為華氏，或將華氏轉換為攝氏。
-- 輸入非數值或非有限數值時顯示錯誤提示。
-- 以 `GridPane` 排列介面，計算邏輯放在獨立的 `TemperatureConverter` 類別。
-- 使用 `src/main/resources/css/style.css` 設定外觀。
+
+
+## 程式檔案
+
+- `TemperatureApp.java`：畫面與按鈕事件
+- `TemperatureConverter.java`：攝氏與華氏溫度換算邏輯
 
 ## 執行方式
 
-需要安裝 JDK 11 與 Maven。在專案根目錄執行：
-
-```shell
+```powershell
 mvn clean javafx:run
-```
 
-攝氏轉華氏公式：`°F = °C × 9 / 5 + 32`  
-華氏轉攝氏公式：`°C = (°F - 32) × 5 / 9`
+
+## 作者
+
+資管一甲C115118129 許家睿
