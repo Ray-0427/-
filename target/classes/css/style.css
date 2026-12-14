@@ -1,0 +1,27 @@
+.root {
+    -fx-font-family: "Microsoft JhengHei", "Arial";
+    -fx-background-color: #f3f7fb;
+}
+
+.title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f4e79;
+}
+
+.button {
+    -fx-background-color: #2878b5;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 24px;
+}
+
+.button:hover {
+    -fx-background-color: #1d5e91;
+}
+
+.result {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #236b45;
+}
